@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "release_status": "development",
   "owner": "Mateusz Pomianek",
-  "license_spdx": "UNDECIDED",
+  "license_spdx": "Apache-2.0",
   "language": "Kotlin/JVM",
   "distribution_kind": "maven",
   "package_identifier": "org.matpomgit:lib-adapt",
